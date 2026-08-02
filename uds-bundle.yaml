@@ -1,0 +1,11 @@
+kind: UDSBundle
+
+metadata:
+  name: excalidraw-test
+  description: Excalidraw add-on for the UDS Core K3d local demo
+  version: "0.1.0"
+
+packages:
+  - name: excalidraw
+    path: zarf-package-excalidraw-arm64-0.1.0.tar.zst
+    ref: 0.1.0

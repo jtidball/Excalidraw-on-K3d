@@ -1,0 +1,26 @@
+kind: ZarfPackageConfig
+
+metadata:
+  name: excalidraw
+  description: "Excalidraw packaged for deployment on UDS Core"
+  version: "0.1.0"
+  annotations:
+    dev.uds.title: "Excalidraw"
+    dev.uds.categories: "Development, Collaboration"
+
+components:
+  - name: excalidraw
+    description: "Deploy the Excalidraw web application"
+    required: true
+
+    manifests:
+      - name: excalidraw
+        namespace: excalidraw
+        files:
+          - manifests/deployment.yaml
+          - manifests/service.yaml
+          - manifests/uds-package.yaml
+
+    images:
+      - docker.io/excalidraw/excalidraw:latest
+      

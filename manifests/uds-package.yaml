@@ -1,0 +1,15 @@
+apiVersion: uds.dev/v1alpha1
+kind: Package
+metadata:
+  name: excalidraw
+  namespace: excalidraw
+spec:
+  network:
+    allow:
+      - direction: Ingress
+        remoteGenerated: IntraNamespace
+        description: "Allow traffic within the Excalidraw namespace"
+
+      - direction: Egress
+        remoteGenerated: IntraNamespace
+        description: "Allow traffic within the Excalidraw namespace"
